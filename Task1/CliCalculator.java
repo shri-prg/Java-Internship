@@ -70,6 +70,7 @@ public class CliCalculator{
                                 System.out.println("Invalid input. Please enter numeric values for numbers and a valid operator.");
                     }
             }
+        sc.close();    
     }
     
 }
